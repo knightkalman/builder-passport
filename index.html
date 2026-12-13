@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Builder Passport — 2026</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="viewer" id="viewer" aria-label="Builder Passport Flipbook">
+    <div class="stage" id="stage">
+      <!-- Static current spread -->
+      <img
+        id="current-spread"
+        class="spread-img"
+        src="images/ai-studio-2026-builder-passport-1.png"
+        alt="Builder Passport page 1 of 9"
+        draggable="false"
+      />
+
+      <!-- 3D Flip Animation Layer -->
+      <div class="flip-layer" id="flip-layer" aria-hidden="true">
+        <div class="base-half base-left">
+          <img id="base-left-img" src="" alt="" draggable="false" />
+          <div class="half-shadow" id="base-left-shadow"></div>
+        </div>
+        <div class="base-half base-right">
+          <img id="base-right-img" src="" alt="" draggable="false" />
+          <div class="half-shadow" id="base-right-shadow"></div>
+        </div>
+        <div class="turning-leaf" id="turning-leaf">
+          <div class="leaf-face leaf-front">
+            <img id="leaf-front-img" src="" alt="" draggable="false" />
+            <div class="leaf-shade" id="leaf-front-shade"></div>
+          </div>
+          <div class="leaf-face leaf-back">
+            <img id="leaf-back-img" src="" alt="" draggable="false" />
+            <div class="leaf-shade" id="leaf-back-shade"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-screen left/right click zones -->
+    <button
+      type="button"
+      class="nav-zone nav-prev"
+      id="nav-prev"
+      aria-label="Previous page"
+    >
+      <span class="nav-chevron" aria-hidden="true">&#8249;</span>
+    </button>
+    <button
+      type="button"
+      class="nav-zone nav-next"
+      id="nav-next"
+      aria-label="Next page"
+    >
+      <span class="nav-chevron" aria-hidden="true">&#8250;</span>
+    </button>
+
+    <!-- Minimal page indicator -->
+    <div class="hud" id="hud" aria-live="polite">
+      <div class="dots" id="dots" role="tablist" aria-label="Passport pages"></div>
+      <span class="counter" id="counter">1 / 9</span>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
